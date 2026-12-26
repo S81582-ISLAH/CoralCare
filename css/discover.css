@@ -1,0 +1,9 @@
+.reef-card h3 {
+    color: var(--ocean);
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.reef-card p {
+    margin-bottom: 0;
+}

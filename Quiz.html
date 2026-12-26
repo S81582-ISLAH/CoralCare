@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Test your knowledge of Malaysia's coral reefs with this interactive seven-question quiz.">
+    <meta name="keywords" content="coral reef quiz, Malaysia coral reefs, marine quiz">
+    <meta name="author" content="CoralCare Malaysia">
+    <title>Quiz | Malaysia Coral Reefs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/quiz.css">
+    <script src="js/quiz.js" defer></script>
+</head>
+<body>
+    <a class="visually-hidden-focusable skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <nav class="navbar navbar-expand-xl navbar-coral" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="img/reef.jpg" alt="CoralCare Malaysia logo" class="brand-mark" width="46" height="46">
+                    <span class="brand-text">Coral<span>Care</span></span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto align-items-xl-center">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Discover.html">Discover</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Education.html">Education</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Gallery.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="Quiz.html">Quiz</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link nav-cta" href="Login.html">Login</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="container my-4">
+        <section class="page-hero">
+            <p class="hero-kicker">Quiz</p>
+            <h1>Coral Reef Knowledge Quiz</h1>
+            <p class="page-lead">Seven questions on Malaysia's coral reefs. Answer each one to see instant feedback, then review your score at the end.</p>
+        </section>
+
+        <div class="quiz-shell">
+            <div class="quiz-topbar">
+                <p class="quiz-progress-text" id="quizProgressText">Question 1 of 7</p>
+                <div class="quiz-progress" id="quizProgress" role="progressbar" aria-valuemin="0" aria-valuemax="7" aria-valuenow="0" aria-label="Quiz progress">
+                    <div class="quiz-progress-fill" id="quizProgressFill"></div>
+                </div>
+            </div>
+
+            <form id="quizForm" novalidate>
+                <fieldset class="quiz-question is-active" data-question="1" data-answer="fringing" data-explanation="Fringing reefs grow directly from the shoreline and are the most common reef type around Malaysia's islands.">
+                    <legend>1. Which type of coral reef is the most common in Malaysia?</legend>
+                    <label class="quiz-option">
+                        <input type="radio" name="q1" value="fringing">
+                        <span class="quiz-option-text">Fringing Reef</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q1" value="barrier">
+                        <span class="quiz-option-text">Barrier Reef</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q1" value="atoll">
+                        <span class="quiz-option-text">Atoll Reef</span>
+                    </label>
+                    <p class="quiz-feedback" role="status"></p>
+                </fieldset>
+
+                <fieldset class="quiz-question" data-question="2" data-answer="zooxanthellae" data-explanation="Zooxanthellae are the microscopic algae that live inside coral tissue, giving corals their colour and most of their energy.">
+                    <legend>2. What gives corals their vibrant colours and main energy source?</legend>
+                    <label class="quiz-option">
+                        <input type="radio" name="q2" value="kelp">
+                        <span class="quiz-option-text">Giant Kelp</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q2" value="zooxanthellae">
+                        <span class="quiz-option-text">Zooxanthellae</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q2" value="plankton">
+                        <span class="quiz-option-text">Plankton</span>
+                    </label>
+                    <p class="quiz-feedback" role="status"></p>
+                </fieldset>
+
+                <fieldset class="quiz-question" data-question="3" data-answer="layang" data-explanation="Pulau Layang-Layang (Swallow Reef) in the South China Sea is Malaysia's premier oceanic atoll.">
+                    <legend>3. Which island is Malaysia's premier oceanic atoll?</legend>
+                    <label class="quiz-option">
+                        <input type="radio" name="q3" value="tioman">
+                        <span class="quiz-option-text">Pulau Tioman</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q3" value="redang">
+                        <span class="quiz-option-text">Pulau Redang</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q3" value="layang">
+                        <span class="quiz-option-text">Pulau Layang-Layang</span>
+                    </label>
+                    <p class="quiz-feedback" role="status"></p>
+                </fieldset>
+
+                <fieldset class="quiz-question" data-question="4" data-answer="25" data-explanation="Coral reefs cover less than 1% of the ocean floor yet support roughly 25% of all marine life.">
+                    <legend>4. Roughly what percentage of all marine life depends on coral reefs?</legend>
+                    <label class="quiz-option">
+                        <input type="radio" name="q4" value="5">
+                        <span class="quiz-option-text">About 5%</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q4" value="25">
+                        <span class="quiz-option-text">About 25%</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q4" value="50">
+                        <span class="quiz-option-text">About 50%</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q4" value="75">
+                        <span class="quiz-option-text">About 75%</span>
+                    </label>
+                    <p class="quiz-feedback" role="status"></p>
+                </fieldset>
+
+                <fieldset class="quiz-question" data-question="5" data-answer="fisheries" data-explanation="Under the Fisheries Act 1985, over 40 islands are gazetted as marine parks with a two-nautical-mile no-fishing zone.">
+                    <legend>5. Under which Malaysian law are marine parks gazetted?</legend>
+                    <label class="quiz-option">
+                        <input type="radio" name="q5" value="fisheries">
+                        <span class="quiz-option-text">Fisheries Act 1985</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q5" value="wildlife">
+                        <span class="quiz-option-text">Wildlife Conservation Act 2010</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q5" value="environmental">
+                        <span class="quiz-option-text">Environmental Quality Act 1974</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q5" value="marine">
+                        <span class="quiz-option-text">Marine Parks Act 1994</span>
+                    </label>
+                    <p class="quiz-feedback" role="status"></p>
+                </fieldset>
+
+                <fieldset class="quiz-question" data-question="6" data-answer="97" data-explanation="Coral reefs act as natural breakwaters that absorb up to 97% of wave energy.">
+                    <legend>6. Up to how much wave energy can coral reefs absorb?</legend>
+                    <label class="quiz-option">
+                        <input type="radio" name="q6" value="25">
+                        <span class="quiz-option-text">Up to 25%</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q6" value="50">
+                        <span class="quiz-option-text">Up to 50%</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q6" value="75">
+                        <span class="quiz-option-text">Up to 75%</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q6" value="97">
+                        <span class="quiz-option-text">Up to 97%</span>
+                    </label>
+                    <p class="quiz-feedback" role="status"></p>
+                </fieldset>
+
+                <fieldset class="quiz-question" data-question="7" data-answer="slow" data-explanation="A healthy reef grows only 0.3 to 2 centimetres a year, so large reef structures take thousands of years to form.">
+                    <legend>7. How fast does a healthy coral reef typically grow per year?</legend>
+                    <label class="quiz-option">
+                        <input type="radio" name="q7" value="slow">
+                        <span class="quiz-option-text">0.3 to 2 cm</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q7" value="medium">
+                        <span class="quiz-option-text">5 to 10 cm</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q7" value="fast">
+                        <span class="quiz-option-text">20 to 50 cm</span>
+                    </label>
+                    <label class="quiz-option">
+                        <input type="radio" name="q7" value="veryfast">
+                        <span class="quiz-option-text">1 to 2 metres</span>
+                    </label>
+                    <p class="quiz-feedback" role="status"></p>
+                </fieldset>
+
+                <div class="quiz-actions">
+                    <button type="button" id="quizNext" class="btn btn-coral" disabled>Next Question</button>
+                </div>
+            </form>
+
+            <div class="quiz-result" id="quizResult" hidden tabindex="-1">
+                <h2 class="section-heading">Your Result</h2>
+                <p class="quiz-score" id="quizScore">0 / 7</p>
+                <p class="quiz-message" id="quizMessage"></p>
+                <ul class="quiz-review" id="quizReview"></ul>
+                <button type="button" id="quizRetake" class="btn btn-coral">Retake Quiz</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-5">
+                    <h3>CoralCare Malaysia</h3>
+                    <p>Raising awareness and inspiring conservation action for Malaysia's coral reefs and marine ecosystems.</p>
+                    <p class="mb-0"><a href="mailto:info@coralcaremalaysia.org">info@coralcaremalaysia.org</a></p>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="About.html">About</a></li>
+                        <li><a href="Discover.html">Discover</a></li>
+                        <li><a href="Education.html">Education</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-4">
+                    <h3>Learn &amp; Connect</h3>
+                    <ul class="footer-links">
+                        <li><a href="Gallery.html">Gallery</a></li>
+                        <li><a href="Quiz.html">Quiz</a></li>
+                        <li><a href="Contact.html">Contact</a></li>
+                        <li><a href="Login.html">Login</a></li>
+                        <li><a href="Register.html">Register</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="mb-1">&copy; 2026 Malaysia Coral Reefs. All rights reserved.</p>
+                <p class="mb-0">Last updated: 31 December 2026 &middot; <a href="mailto:info@coralcaremalaysia.org">Email us</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Malaysia's coral reefs, marine biodiversity and conservation efforts across the Coral Triangle.">
+    <meta name="keywords" content="Malaysia coral reefs, Coral Triangle, marine conservation, Pulau Redang, Pulau Sipadan">
+    <meta name="author" content="CoralCare Malaysia">
+    <title>Home | Malaysia Coral Reefs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/home.css">
+    <script src="js/home.js" defer></script>
+</head>
+<body>
+    <a class="visually-hidden-focusable skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <nav class="navbar navbar-expand-xl navbar-coral" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="img/reef.jpg" alt="CoralCare Malaysia logo" class="brand-mark" width="46" height="46">
+                    <span class="brand-text">Coral<span>Care</span></span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav ms-auto align-items-xl-center">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="About.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Discover.html">Discover</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Education.html">Education</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Gallery.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Quiz.html">Quiz</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link nav-cta" href="Login.html">Login</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main" class="container my-4">
+        <section class="hero">
+            <p class="hero-kicker">Coral Triangle &middot; Malaysia</p>
+            <h1>Malaysia's Coral Reefs</h1>
+            <p class="hero-lead">Malaysia sits at the heart of the Coral Triangle, a global epicentre of marine biodiversity. From Pulau Redang to Pulau Sipadan, these reefs shelter over 500 species of coral and thousands of marine species.</p>
+            <div class="d-flex flex-wrap gap-3">
+                <a class="btn btn-coral btn-lg" href="Discover.html">Discover Reefs</a>
+                <a class="btn btn-outline-light btn-lg" href="Quiz.html">Take the Quiz</a>
+            </div>
+        </section>
+
+        <section class="row g-3 mb-4" aria-label="Key reef statistics">
+            <div class="col-6 col-lg-3">
+                <div class="stat-card">
+                    <p class="stat-number">500+</p>
+                    <p class="stat-label">Species of hard and soft corals</p>
+                </div>
+            </div>
+            <div class="col-6 col-lg-3">
+                <div class="stat-card">
+                    <p class="stat-number">40+</p>
+                    <p class="stat-label">Gazetted marine parks</p>
+                </div>
+            </div>
+            <div class="col-6 col-lg-3">
+                <div class="stat-card">
+                    <p class="stat-number">25%</p>
+                    <p class="stat-label">Of marine life depends on reefs</p>
+                </div>
+            </div>
+            <div class="col-6 col-lg-3">
+                <div class="stat-card">
+                    <p class="stat-number">97%</p>
+                    <p class="stat-label">Of wave energy absorbed by reefs</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-card mb-4">
+            <h2 class="section-heading">Explore Malaysia's Coral Reefs</h2>
+            <div id="info">
+                <h3>The Beauty of Coral Reefs</h3>
+                <p>Malaysia is proudly situated within the world-renowned Coral Triangle, a vast marine region globally recognized as the epicenter of marine biodiversity, encompassing the crystal-clear waters of the South China Sea, the Sulu Sea, and the Celebes Sea. Stretching from the protected marine parks of Pulau Redang, Pulau Perhentian, and Pulau Tioman on the East Coast of Peninsular Malaysia to the legendary diving sanctuaries of Pulau Sipadan and Pulau Mabul in Sabah, these thriving underwater gardens are home to over 500 species of vibrant hard and soft corals, alongside thousands of colorful reef fish, endangered sea turtles, and fascinating marine invertebrates. Beyond their breathtaking beauty that attracts divers and nature lovers from around the globe, Malaysia's coral reefs play an irreplaceable ecological and economic role by acting as vital breeding and nursery grounds for marine life, supporting local fisheries and sustainable tourism, and serving as natural underwater barriers that absorb wave energy to protect our coastlines from erosion and severe storms.</p>
+            </div>
+            <div id="more_info">
+                <p>Beyond their breathtaking beauty that attracts divers and nature lovers from around the globe, Malaysia's coral reefs play an irreplaceable ecological and economic role by acting as vital breeding and nursery grounds for marine life, supporting local fisheries and sustainable tourism, and serving as natural underwater barriers that absorb wave energy to protect our coastlines from erosion and severe storms. Preserving these delicate ecosystems through sustainable practices and marine conservation efforts ensures that future generations can continue to witness and benefit from Malaysia's rich underwater heritage.</p>
+            </div>
+            <div class="text-end mt-3">
+                <button type="button" id="button_explore" class="btn btn-coral" onclick="toogleInfo()">Explore Now</button>
+            </div>
+        </section>
+
+        <section class="section-card mb-4">
+            <h2 class="section-heading">Preview Coral Reefs</h2>
+            <p>Discover the distinct formations and vibrant marine habitats that make up Malaysia's underwater ecosystem. From the easily accessible fringing reefs surrounding islands like Pulau Redang and Pulau Tioman to the dramatic drop-offs of oceanic atolls like Layang-Layang, explore our visual showcase to see the unique shapes, colors, and biodiversity thriving beneath the surface.</p>
+            <div class="row g-3 mt-1">
+                <div class="col-md-4">
+                    <a class="quick-link" href="Discover.html">
+                        <span class="quick-link-title">Reef Types</span>
+                        <span class="quick-link-text">Fringing, barrier and atoll formations</span>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a class="quick-link" href="Education.html">
+                        <span class="quick-link-title">Conservation</span>
+                        <span class="quick-link-text">Threats, marine parks and reef-safe tips</span>
+                    </a>
+                </div>
+                <div class="col-md-4">
+                    <a class="quick-link" href="Gallery.html">
+                        <span class="quick-link-title">Photo Gallery</span>
+                        <span class="quick-link-text">A visual tour of Malaysia's underwater habitats</span>
+                    </a>
+                </div>
+            </div>
+            <div class="text-end mt-4">
+                <button type="button" id="button_read_more" class="btn btn-coral">Explore Reef Types</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-5">
+                    <h3>CoralCare Malaysia</h3>
+                    <p>Raising awareness and inspiring conservation action for Malaysia's coral reefs and marine ecosystems.</p>
+                    <p class="mb-0"><a href="mailto:info@coralcaremalaysia.org">info@coralcaremalaysia.org</a></p>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h3>Explore</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="About.html">About</a></li>
+                        <li><a href="Discover.html">Discover</a></li>
+                        <li><a href="Education.html">Education</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-4">
+                    <h3>Learn &amp; Connect</h3>
+                    <ul class="footer-links">
+                        <li><a href="Gallery.html">Gallery</a></li>
+                        <li><a href="Quiz.html">Quiz</a></li>
+                        <li><a href="Contact.html">Contact</a></li>
+                        <li><a href="Login.html">Login</a></li>
+                        <li><a href="Register.html">Register</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="mb-1">&copy; 2026 Malaysia Coral Reefs. All rights reserved.</p>
+                <p class="mb-0">Last updated: 31 December 2026 &middot; <a href="mailto:info@coralcaremalaysia.org">Email us</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
